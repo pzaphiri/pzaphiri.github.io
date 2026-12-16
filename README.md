@@ -3,7 +3,7 @@
 Personal website of Prof. Panayiotis Zaphiris. Plain HTML and CSS, with no build step: edit a file, commit, and GitHub Pages publishes it.
 
 - `index.html`: home page
-- `research/`, `publications/`, `teaching/`, `contact/`: one `index.html` each
+- `about/`, `research/`, `projects/`, `publications/`, `teaching/`, `leadership/`, `talks/`, `contact/`: one `index.html` each
 - `assets/style.css`: design
 - `assets/publications.js`: the search box on the publications page
 - `assets/reading.js`: the "Reading options" menu

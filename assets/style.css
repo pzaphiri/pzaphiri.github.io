@@ -101,3 +101,10 @@ footer p{margin:0}
 @media (max-width:48rem){.year{grid-template-columns:minmax(0,1fr)}.year h3{margin-bottom:.7rem}}
 .jump a{color:var(--link);font-size:1em;padding:.2rem 0;text-decoration:underline}
 .rel{font-weight:500;margin-bottom:.5em}.body h3{font-size:1.2em;margin-top:1.8em}.body .year h3{font-size:1.1em;margin-top:0}
+.rows{margin:0 0 var(--gap)}
+.rows div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:0 1rem;padding:.55em 0;border-top:1px solid var(--line)}
+dt{font-weight:600}
+dd{margin:0}
+dl:not(.rows) dd{margin:0 0 1.2em}
+.meta{color:var(--soft);margin-bottom:.6em}
+@media (max-width:48rem){nav{width:100%}nav ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(5.7em,1fr));gap:0 .6rem}.rows div{grid-template-columns:minmax(0,1fr)}}
