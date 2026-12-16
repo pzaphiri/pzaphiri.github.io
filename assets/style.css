@@ -108,3 +108,8 @@ dd{margin:0}
 dl:not(.rows) dd{margin:0 0 1.2em}
 .meta{color:var(--soft);margin-bottom:.6em}
 @media (max-width:48rem){nav{width:100%}nav ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(5.7em,1fr));gap:0 .6rem}.rows div{grid-template-columns:minmax(0,1fr)}}
+.body ul.news{list-style:none;padding:0}
+.news li{border-top:1px solid var(--line);padding:1em 0 .2em;margin:0}
+.body .news h3{margin:0 0 .35em;font-size:1.1em;line-height:1.35}
+.news .meta{font-size:.9em;margin-bottom:.2em}
+.news p{margin-bottom:.8em}
