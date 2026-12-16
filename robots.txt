@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zaphiris.org/sitemap.xml
