@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://zaphiris.org/</loc></url>
-<url><loc>https://zaphiris.org/about/</loc></url>
+<url><loc>https://zaphiris.org/about/</loc></url><url><loc>https://zaphiris.org/about/cv/</loc></url>
 <url><loc>https://zaphiris.org/research/</loc></url>
 <url><loc>https://zaphiris.org/publications/</loc></url>
 <url><loc>https://zaphiris.org/teaching/</loc></url>
