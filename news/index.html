@@ -14,18 +14,18 @@
 <link rel="stylesheet" href="../assets/style.css?v=dd6bff2e">
 <script src="../assets/reading.js?v=79e08cd4"></script>
 <style>
-.vgrid{width:min(64rem,calc(100vw - 2*clamp(1.25rem,4vw,3rem)));max-width:none;list-style:none;margin:1.5rem 0 2.5rem;padding:0!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:2.25rem 2rem}
-.vgrid li{margin:0}
+.vgrid{width:min(64rem,calc(100vw - 2*clamp(1.25rem,4vw,3rem)));max-width:none;list-style:none;margin:1.5rem 0 2.5rem;padding:0!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(12rem,100%),1fr));gap:1.75rem 1.5rem}
+.vgrid li{margin:0;max-width:19rem}
 .vthumb{position:relative;display:block;aspect-ratio:16/9;border-radius:4px;overflow:hidden;background:#000}
 .vthumb img{width:100%;height:100%;object-fit:cover;display:block}
-.vplay{position:absolute;left:1.25rem;top:50%;transform:translateY(-50%);width:3.6rem;height:3.6rem;border-radius:50%;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.25)}
-.vplay::after{content:"";position:absolute;left:54%;top:50%;transform:translate(-50%,-50%);border-style:solid;border-width:.6rem 0 .6rem 1rem;border-color:transparent transparent transparent #111}
+.vplay{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);width:2.6rem;height:2.6rem;border-radius:50%;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.25)}
+.vplay::after{content:"";position:absolute;left:54%;top:50%;transform:translate(-50%,-50%);border-style:solid;border-width:.45rem 0 .45rem .75rem;border-color:transparent transparent transparent #111}
 .vthumb:hover .vplay,.vthumb:focus-visible .vplay{transform:translateY(-50%) scale(1.08)}
 .vthumb iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.vgrid h3{text-wrap:pretty;font-size:1.25em;line-height:1.25;margin:.85rem 0 .35rem}
+.vgrid h3{text-wrap:pretty;font-size:1em;line-height:1.3;margin:.6rem 0 .25rem}
 .vgrid h3 a{color:var(--ink);text-decoration:none}
 .vgrid h3 a:hover{text-decoration:underline}
-.vmeta{color:var(--soft);margin:0}
+.vmeta{color:var(--soft);margin:0;font-size:.85em}
 .vhead{margin-top:2rem}
 </style>
 <script>
