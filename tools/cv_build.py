@@ -187,6 +187,7 @@ def main():
     head = re.sub(r'(<meta property="og:description" content=")[^"]*', r"\1Full curriculum vitae of Panayiotis Zaphiris: positions, education, research projects, supervision, service and publications.", head)
     head = re.sub(r'(<meta property="og:title" content=")[^"]*', r"\1Curriculum Vitae | Prof. Panayiotis Zaphiris", head)
     head = head.replace('href="https://zaphiris.org/about/"', 'href="https://zaphiris.org/about/cv/"')
+    head = head.replace('content="https://zaphiris.org/about/"', 'content="https://zaphiris.org/about/cv/"')
     head = head.replace('aria-current=page>About', '>About').replace('<a href="../../about/">About</a>', '<a href="../../about/" aria-current=page>About</a>')
     css = """<style>
 .cvrow{display:grid;grid-template-columns:9rem 1fr;gap:.25rem 1rem;padding:.45rem 0;border-bottom:1px solid var(--line)}
