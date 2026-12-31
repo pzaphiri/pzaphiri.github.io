@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="el"><head><meta charset="utf-8"><title>Το κτίριο της Σχολής Θαλάσσιων Επιστημών, Τεχνολογίας και Βιώσιμης Ανάπτυξης του ΤΕΠΑΚ στην Λάρνακα</title>
-<meta name="description" content="Το νέο κτίριο του Τεχνολογικού Πανεπιστημίου Κύπρου στη Λάρνακα σε 3D: εξωτερικό με τη λίμνη και το καΐκι, τρία επίπεδα και η χρήση κάθε χώρου.">
+<meta name="description" content="Το νέο κτίριο του Τεχνολογικού Πανεπιστημίου Κύπρου στη Λάρνακα σε 3D: εξωτερικό με τη λίμνη, τρία επίπεδα και η χρήση κάθε χώρου.">
 <link rel="canonical" href="https://zaphiris.org/larnaka/">
 <meta property="og:title" content="Το κτίριο της Σχολής Θαλάσσιων Επιστημών, Τεχνολογίας και Βιώσιμης Ανάπτυξης του ΤΕΠΑΚ στην Λάρνακα">
-<meta property="og:description" content="Το νέο κτίριο του Τεχνολογικού Πανεπιστημίου Κύπρου στη Λάρνακα σε 3D: εξωτερικό με τη λίμνη και το καΐκι, τρία επίπεδα και η χρήση κάθε χώρου.">
+<meta property="og:description" content="Το νέο κτίριο του Τεχνολογικού Πανεπιστημίου Κύπρου στη Λάρνακα σε 3D: εξωτερικό με τη λίμνη, τρία επίπεδα και η χρήση κάθε χώρου.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://zaphiris.org/larnaka/">
 <meta property="og:site_name" content="Panayiotis Zaphiris">
 <meta property="og:locale" content="el_GR">
-<meta property="og:image" content="https://zaphiris.org/larnaka/share.jpg">
+<meta property="og:image" content="https://zaphiris.org/larnaka/share-2.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Το κτίριο το σούρουπο, με φωτισμένο εσωτερικό, δίπλα στη λίμνη με το καΐκι">
+<meta property="og:image:alt" content="Το κτίριο το σούρουπο, με φωτισμένο εσωτερικό, δίπλα στη λίμνη">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -67,7 +67,7 @@ const VIEWS = {
   f: { t: 'Όροφος', d: 'Εργαστήρια βιολογίας, χημείας και γενετικής, αίθουσες, δωμάτια μελέτης, γραφεία και η μεγάλη βεράντα, 6 μέτρα πάνω από το ισόγειο.', fit: [-14, 57, 6.05, 6] },
 };
 const FACTS = [['Επίπεδα', 'ισόγειο, μεσοπάτωμα, όροφος'], ['Υψηλότερο σημείο', '+16,65 μ.'], ['Υαλοπέτασμα εισόδου', '9,3 μ. ύψος'], ['Μήκος πτέρυγας', 'περίπου 78 μ.'], ['Μεγάλη βεράντα', '28,8 μ. μήκος'], ['Φωτοβολταϊκά', '176 πλαίσια']];
-const TAGS = [['Κτίριο εργαστηρίων', [-22.7, 12.2, 9.5]], ['Κύρια είσοδος', Wp(-4, -1.2, 4), [.82, -.57]], ['Student’s Hub', [24, 12.3, 8]], ['Πτέρυγα διδασκαλίας και εργαστηρίων', Wp(50, 5.75, 12.6)], ['Κλιμακοστάσιο 2', Wp(31.3, -3.5, 16)], ['Καφετέρια', Wp(57, 6.6, 2.2), [-.82, .57]], ['Λίμνη με καΐκι', [12.6, 5.2, 41.2]], ['Μεγάλη βεράντα', Wp(31, 15, 8), [-.82, .57]], ['Αμφιθέατρο', Wp(35.5, 12, 2.2), [-.82, .57]], ['Κεντρικό κτίριο', [9.5, 10.25, 21.35], [0, 1]], ['Student’s Hub', [22.6, 2.9, 18.05], [0, 1]]];
+const TAGS = [['Κτίριο εργαστηρίων', [-22.7, 12.2, 9.5]], ['Κύρια είσοδος', Wp(-4, -1.2, 4), [.82, -.57]], ['Student’s Hub', [24, 12.3, 8]], ['Πτέρυγα διδασκαλίας και εργαστηρίων', Wp(50, 5.75, 12.6)], ['Κλιμακοστάσιο 2', Wp(31.3, -3.5, 16)], ['Καφετέρια', Wp(57, 6.6, 2.2), [-.82, .57]], ['Λίμνη', [12.6, .5, 41.2]], ['Μεγάλη βεράντα', Wp(31, 15, 8), [-.82, .57]], ['Αμφιθέατρο', Wp(35.5, 12, 2.2), [-.82, .57]], ['Κεντρικό κτίριο', [9.5, 10.25, 21.35], [0, 1]], ['Student’s Hub', [22.6, 2.9, 18.05], [0, 1]]];
 const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(36, 1, 1, 4000), R = new THREE.WebGLRenderer({ canvas: cv, antialias: true, powerPreference: 'high-performance' });
 R.setPixelRatio(Math.min(devicePixelRatio, 2)); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.toneMapping = THREE.ACESFilmicToneMapping;
 // ---- ουρανός (θόλος με διαβάθμιση, ήλιο και αραιά σύννεφα) ----
@@ -127,7 +127,7 @@ function label() {
 }
 function side() {
   const V = VIEWS[view]; $('ttl').textContent = V.t; $('txt').textContent = V.d; let h = '';
-  if (view === 'ext') h = '<ul>' + FACTS.map(([a, b]) => `<li><button disabled style="cursor:default;color:var(--ink)">${a}<b>${b}</b></button></li>`).join('') + '</ul><h3>Πηγές</h3><p>Γεωμετρία από τα τελικά σχέδια κατασκευής του 2026 των αρχιτεκτόνων D. Michael &amp; Associates: κατόψεις ισογείου, μεσοπατώματος, ορόφου και δώματος, όψεις Α έως G, τομές και σχέδιο περιβάλλοντος χώρου. Τοίχοι, κολόνες και θύρες διαβάστηκαν απευθείας από τις κατόψεις.</p><h3>Τι είναι κατά προσέγγιση</h3><p>Έπιπλα, φύτευση, καΐκι και εξοπλισμός δώματος είναι ενδεικτικά. Ύψη μικρών παραθύρων και εσωτερικά υλικά ακολουθούν τις όψεις και τον πίνακα τελειωμάτων όπου διαβάζονται, αλλιώς εκτίμηση. Τα εμβαδά είναι καθαρά και στρογγυλεμένα. Το τοπίο γύρω από το οικόπεδο είναι σκηνικό και δεν αποδίδει τη γειτονιά.</p>';
+  if (view === 'ext') h = '<ul>' + FACTS.map(([a, b]) => `<li><button disabled style="cursor:default;color:var(--ink)">${a}<b>${b}</b></button></li>`).join('') + '</ul><h3>Πηγές</h3><p>Γεωμετρία από τα τελικά σχέδια κατασκευής του 2026 των αρχιτεκτόνων D. Michael &amp; Associates: κατόψεις ισογείου, μεσοπατώματος, ορόφου και δώματος, όψεις Α έως G, τομές και σχέδιο περιβάλλοντος χώρου. Τοίχοι, κολόνες και θύρες διαβάστηκαν απευθείας από τις κατόψεις.</p><h3>Τι είναι κατά προσέγγιση</h3><p>Έπιπλα, φύτευση και εξοπλισμός δώματος είναι ενδεικτικά. Ύψη μικρών παραθύρων και εσωτερικά υλικά ακολουθούν τις όψεις και τον πίνακα τελειωμάτων όπου διαβάζονται, αλλιώς εκτίμηση. Τα εμβαδά είναι καθαρά και στρογγυλεμένα. Το τοπίο γύρω από το οικόπεδο είναι σκηνικό και δεν αποδίδει τη γειτονιά.</p>';
   else for (const u in USES) { const a = ROOMS[view].filter(q => q.use === u); if (a.length) h += `<h3><i style="background:${USES[u][1]}"></i>${USES[u][0]}</h3><ul>` + a.map(q => `<li><button data-r="${q.id}" aria-pressed="false">${esc(q.name)}<b>${num(q.area)} τ.μ.</b></button></li>`).join('') + '</ul>'; }
   $('list').innerHTML = h; scr.scrollTop = 0;
 }

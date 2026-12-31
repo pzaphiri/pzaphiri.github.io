@@ -142,8 +142,6 @@ export function makeMaterials(q = 1) {
   M.palm = S({ map: TX.frond, alphaTest: .4, roughness: .8, side: THREE.DoubleSide });
   M.flower = S({ color: 0xd65f93, roughness: .9, side: THREE.DoubleSide });
   M.trunk = S({ color: 0x7a6248, roughness: 1 });
-  M.boat = S({ color: 0x8a5a36, roughness: .7 });
-  M.boatW = S({ color: 0xf2efe6, roughness: .6 }); M.boatB = S({ color: 0x2c62a3, roughness: .55 }); M.boatR = S({ color: 0x7c3a2c, roughness: .7 }); M.deck = S({ color: 0xb89468, roughness: .8 });
   M.car1 = S({ color: 0xd9dadb, metalness: .6, roughness: .3 }); M.car2 = S({ color: 0x2f3b4c, metalness: .6, roughness: .3 }); M.car3 = S({ color: 0x8c2f2a, metalness: .6, roughness: .3 });
   M.carG = S({ color: 0x1b2026, metalness: .8, roughness: .1 });
   M.line = S({ color: 0xf3f1ea, roughness: .9 });

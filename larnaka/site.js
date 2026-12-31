@@ -1,4 +1,4 @@
-// site.js — περιβάλλων χώρος: έδαφος με την υφή του σχεδίου, λίμνη, καΐκι, δέντρα, φοίνικες
+// site.js — περιβάλλων χώρος: έδαφος με την υφή του σχεδίου, λίμνη, δέντρα, φοίνικες
 import * as THREE from 'three';
 import { Builder, W, TX } from './core.js';
 export const SITE = { x0: -102.408, x1: 107.859, z0: -30.534, z1: 118.029 };
@@ -96,23 +96,6 @@ function palm(B, x, z, h, i) {
   }
   B.blob('trunk', top[0], top[1] - .1, top[2], .5, .6, .5, i + 3, 1);
 }
-function boat(B, cx, cz, y0, L, beam) {   // παραδοσιακό καΐκι: λευκή γάστρα, μπλε ζωνάρι, ξύλινο κατάστρωμα, μικρή καμπίνα και κατάρτι
-  const N = 18, half = t => beam / 2 * Math.pow(Math.max(0, 1 - Math.pow(Math.abs(t), 2.4)), .55), sheer = t => 1.25 + .55 * t * t + (t > 0 ? .25 * t * t * t : 0), keel = t => .05 + .95 * Math.pow(Math.abs(t), 3.2);
-  const sec = t => { const w = half(t), g = sheer(t), k = keel(t), x = cx + t * L / 2; return [[x, y0 + k, cz], [x, y0 + k + (g - k) * .42, cz + w * .78], [x, y0 + g - .3, cz + w], [x, y0 + g, cz + w * 1.02]]; };
-  for (let i = 0; i < N; i++) { const t0 = -1 + 2 * i / N, t1 = -1 + 2 * (i + 1) / N, a = sec(t0), b = sec(t1);
-    for (const sgn of [1, -1]) { const mz = p => [p[0], p[1], cz + (p[2] - cz) * sgn];
-      for (let j = 0; j < 3; j++) { const m = ['boatR', 'boatW', 'boatB'][j], q = [mz(a[j]), mz(b[j]), mz(b[j + 1]), mz(a[j + 1])]; if (sgn > 0) B.quad(m, q[1], q[0], q[3], q[2]); else B.quad(m, q[0], q[1], q[2], q[3]); }
-      B.bar('boat', mz(a[3]), mz(b[3]), .045); }
-    const d0 = y0 + sheer(t0) - .28, d1 = y0 + sheer(t1) - .28, w0 = half(t0) * .97, w1 = half(t1) * .97; B.quad('deck', [a[0][0], d0, cz + w0], [b[0][0], d1, cz + w1], [b[0][0], d1, cz - w1], [a[0][0], d0, cz - w0]);
-  }
-  const kx = cx - L * .2;
-  B.box('boatW', kx, y0 + 1.9, cz, 2.6, 1.8, 1.9); B.box('boatB', kx, y0 + 2.84, cz, 3.0, .09, 2.3);
-  B.box('glassD', kx, y0 + 2.32, cz, 2.64, .42, 1.3); B.box('glassD', kx, y0 + 2.32, cz, 1.7, .42, 1.94);
-  B.cyl('boat', cx + L * .08, cz, .11, y0 + 1.0, y0 + 7.4, 8, .07); B.bar('boat', [cx + L * .08, y0 + 2.7, cz], [cx - L * .08, y0 + 3.0, cz], .1);
-  B.bar('steelG', [cx + L * .08, y0 + 7.3, cz], [cx + L * .49, y0 + 2.25, cz], .02); B.bar('steelG', [cx + L * .08, y0 + 7.3, cz], [cx - L * .47, y0 + 2.0, cz], .02);
-  B.box('boat', cx + L * .3, y0 + 1.38, cz, .5, .1, 1.5); B.box('boat', cx - L * .41, y0 + 1.4, cz, .08, .7, .5);
-}
-
 export function buildSite(M, o = {}) {
   LAMPS.length = 0;
   const B = new Builder(), S = SITE;
@@ -120,7 +103,6 @@ export function buildSite(M, o = {}) {
   // λίμνη: τοιχίο και πυθμένας
   for (let i = 0; i < POND.length; i++) { const a = POND[i], b = POND[(i + 1) % POND.length]; B.vq('ffc', a[0], a[1], b[0], b[1], -1.4, -0.15); }
   B.poly('pondBed', POND, -1.4);
-  boat(B, 11.5, 41.2, WATER_Y - .42, 14, 4.2);
   if (o.plants !== false) TREES.forEach((t, i) => tree(B, t[0], t[1], t[2], i));
   if (o.plants !== false) PALMS.forEach((p, i) => palm(B, p[0], p[1], p[2], i));
   if (o.plants !== false) SHRUBS.forEach((s, i) => { for (let k = 0; k < 3; k++) { const a = k * 2.1 + i, r = .8 + hash(i, k) * .5; shrub(B, s[0] + Math.cos(a) * .85, s[1] + Math.sin(a) * .85, r, i * 5 + k, (i + k) % 3 === 0); } });
