@@ -62,7 +62,7 @@ main #info{position:absolute;left:20px;bottom:132px;margin:0;width:max-content;m
 @media(max-width:760px){#walk{left:12px}#names{right:12px;padding:8px 14px}#names:not([hidden])+#dusk{margin:0}main #info{bottom:116px}.tour header p{display:block;font-size:14px;line-height:1.3;margin-top:3px}.tour.full header p{display:none}#tb{left:12px;bottom:10px;gap:4px}#tb .t{display:none}#cnt{padding:0 8px;font-size:13px}#map{right:12px;bottom:62px;width:116px;padding:4px 5px 2px}#map p{font-size:12px}#tip{top:84px;font-size:14px}.full #tip{top:64px}#hot span{font-size:13px;padding:6px 9px}}
 @media(max-width:360px){nav button{font-size:12px;padding:6px 1px}#walk{font-size:13px;padding:8px 10px;gap:6px}#names{font-size:13px;padding:8px 10px}}
 </style>
-<script>fetch("v.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(/^[0-9a-f]{8}$/.test(v)&&v!=="214b7254"&&sessionStorage.getItem("v")!==v){sessionStorage.setItem("v",v);location.reload()}}).catch(()=>{})</script>
+<script>fetch("v.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(/^[0-9a-f]{8}$/.test(v)&&v!=="6471efb9"&&sessionStorage.getItem("v")!==v){sessionStorage.setItem("v",v);location.reload()}}).catch(()=>{})</script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/","./core.js":"./core.js?v=45a3de39","./data.js":"./data.js?v=db48214f","./furn.js":"./furn.js?v=c09440e2","./model.js":"./model.js?v=69397d16","./rooms.js":"./rooms.js?v=ae14cffe","./site.js":"./site.js?v=0fc3995e","./stops.js":"./stops.js?v=b256480b","./tour.js":"./tour.js?v=25f064ba"}}</script>
 </head><body>
 <main><canvas id="c" tabindex="0" aria-label="Τρισδιάστατο μοντέλο του κτιρίου. Σύρετε για περιστροφή."></canvas><div id="lab" aria-hidden="true"></div>
@@ -84,7 +84,7 @@ import { TX } from './core.js';
 import { makeTour } from './tour.js';
 const $ = i => document.getElementById(i), cv = $('c'), box = cv.parentElement, scr = $('scroll'), small = matchMedia('(max-width:760px)').matches || navigator.maxTouchPoints > 1, Wp = (u, v, y) => { const p = w2m(u, v); return [p[0], y, p[1]]; };
 const VIEWS = {
-  ext: { t: 'Εξωτερική όψη', d: 'Το κτίριο εργαστηρίων με τα φωτοβολταϊκά, το κεντρικό κτίριο με το Student’s Hub και η πτέρυγα διδασκαλίας που πατά σε κολόνες δίπλα στη λίμνη.', cam: [53.125, 26.507, 107.298], at: [36.59, 3.644, 30.306], fov: 50, hw: .6466, hh: .3968 },
+  ext: { t: 'Εξωτερική όψη', d: 'Το κτίριο εργαστηρίων με τα φωτοβολταϊκά, το κεντρικό κτίριο με το Student’s Hub και η πτέρυγα διδασκαλίας που πατά σε κολόνες δίπλα στη λίμνη.', cam: [-109.973, 48.281, 130.181], at: [6.64, 17.052, 10.49], fov: 50, hw: .5502, hh: .34 },
   g: { t: 'Ισόγειο', d: 'Εργαστήρια θαλασσινού νερού, αίθουσα διαλέξεων, υγρό εργαστήριο, Student’s Hub, δύο αίθουσες διδασκαλίας, αμφιθέατρο και καφετέρια. Τομή 2,6 μ. πάνω από το δάπεδο.', fit: [-14, 57, -1, 0] },
   m: { t: 'Μεσοπάτωμα', d: 'Τέσσερα εργαστήρια πάνω από τα εργαστήρια 3 έως 5 και μηχανολογικοί χώροι του κεντρικού κτιρίου. Το υπόλοιπο κτίριο φαίνεται στη στάθμη του ισογείου.', fit: [-14, 54, 3.25, 3.2, [-37, -5, 30, 24]] },
   f: { t: 'Όροφος', d: 'Εργαστήρια βιολογίας, χημείας και γενετικής, αίθουσες, δωμάτια μελέτης, γραφεία και η μεγάλη βεράντα, 6 μέτρα πάνω από το ισόγειο.', fit: [-14, 57, 6.05, 6] },
@@ -192,6 +192,8 @@ function loop() {
   requestAnimationFrame(loop); if (!ready) return; const now = performance.now();
   if (dive) return diving(now); if (tour.S.on) { if (tour.tick(now)) tour.draw(now); return; }
   if (go) { go.t = go.t === 1 ? 1 : Math.min(1, (performance.now() - go.t0) / 950); const k = go.t < .5 ? 4 * go.t ** 3 : 1 - (2 - 2 * go.t) ** 3 / 2; cam.position.lerpVectors(go.a, go.b, k); ctl.target.lerpVectors(go.c, go.d, k); if (go.fa !== go.fb) { fov0 = go.fa + (go.fb - go.fa) * k; setFov(); } if (go.t === 1) go = null; dirty = 3; }
+  // το σημείο περιστροφής είναι ψηλά στην αρχική όψη: το όριο της γωνίας ακολουθεί, ώστε η κάμερα να κατεβαίνει ως τα 4 μ.
+  if (ctl.maxPolarAngle < 3) ctl.maxPolarAngle = Math.max(1.52, Math.acos(Math.max(-.95, Math.min(1, (4 - ctl.target.y) / cam.position.distanceTo(ctl.target)))));
   if (ctl.update()) dirty = 3; if (dirty > 0) { dirty--; draw(); }
 }
 function draw() { dome.position.copy(cam.position); R.render(scene, cam); place(); }
@@ -255,7 +257,7 @@ const setFull = f => { document.body.classList.toggle('full', f); $('fw').textCo
 $('fold').onclick = () => setFull(!document.body.classList.contains('full'));   // η σελίδα ανοίγει πάντα με το πλαίσιο ανοικτό
 $('info').onclick = e => { if (e.target.closest('.in')) walk(inside(sel)); else if (e.target.closest('.x')) { pick(null); cv.focus({ preventScroll: true }); } };
 document.querySelector('nav').onclick = e => { const b = e.target.closest('button'); if (!b || !ready || b.id === 'walk') return; if (b.id === 'dusk') setLook(look === 'day' ? 'dusk' : 'day'); else if (b.id === 'names') { names = !names; label(); } else show(b.dataset.v); b.scrollIntoView({ block: 'nearest', inline: 'nearest' }); };
-// όψη στον χώρο στάθμευσης: στην αρχική λήψη τον κρύβει το κτίριο εργαστηρίων
+// κοντινή όψη στον χώρο στάθμευσης
 const PARK = { cam: [-58, 34, -26], at: [-57, 0, 6], hw: .6, hh: .42 };
 const seePark = () => { const at = new THREE.Vector3(...PARK.at), tv = tanV(fov0), k = Math.max(1, PARK.hw / (tv * cam.aspect), PARK.hh / tv); go = { t: calm ? 1 : 0, t0: performance.now(), a: cam.position.clone(), b: new THREE.Vector3(...PARK.cam).sub(at).multiplyScalar(k).add(at), c: ctl.target.clone(), d: at, fa: fov0, fb: fov0 }; dirty = 3; };
 const fly = q => { const d = new THREE.Vector3(q.c[0], q.y, q.c[1]); go = { t: calm ? 1 : 0, t0: performance.now(), a: cam.position.clone(), b: cam.position.clone().sub(ctl.target).setLength(Math.min(46, cam.position.distanceTo(ctl.target))).add(d), c: ctl.target.clone(), d, fa: fov0, fb: fov0 }; };
@@ -264,7 +266,7 @@ let dn; cv.addEventListener('pointerdown', e => { if (dive || tour.S.on) { dn = 
 cv.addEventListener('pointerup', e => { if (!dn || Math.hypot(e.clientX - dn[0], e.clientY - dn[1]) > 6 || view === 'ext') return; const b = cv.getBoundingClientRect(), ray = new THREE.Raycaster(); ray.setFromCamera(new THREE.Vector2((e.clientX - b.left) / b.width * 2 - 1, 1 - (e.clientY - b.top) / b.height * 2), cam);
   let best = null, bt = 1e9; const o = ray.ray.origin, d = ray.ray.direction; for (const q of ROOMS[view]) { const t = (q.y - o.y) / d.y; if (t > 0 && t < bt && inPoly(o.x + d.x * t, o.z + d.z * t, q.poly)) { best = q; bt = t; } }
   if (best || sel) pick(best === sel ? null : best, true); });
-cv.addEventListener('keydown', e => { if (dive || tour.S.on) return; const s = { ArrowLeft: [-.12, 0], ArrowRight: [.12, 0], ArrowUp: [0, -.08], ArrowDown: [0, .08] }[e.key]; if (!s) return; e.preventDefault(); const p = new THREE.Spherical().setFromVector3(cam.position.clone().sub(ctl.target)); p.theta += s[0]; p.phi = Math.min(1.5, Math.max(.05, p.phi + s[1])); cam.position.setFromSpherical(p).add(ctl.target); dirty = 3; });
+cv.addEventListener('keydown', e => { if (dive || tour.S.on) return; const s = { ArrowLeft: [-.12, 0], ArrowRight: [.12, 0], ArrowUp: [0, -.08], ArrowDown: [0, .08] }[e.key]; if (!s) return; e.preventDefault(); const p = new THREE.Spherical().setFromVector3(cam.position.clone().sub(ctl.target)); p.theta += s[0]; p.phi = Math.min(ctl.maxPolarAngle, Math.max(.05, p.phi + s[1])); cam.position.setFromSpherical(p).add(ctl.target); dirty = 3; });
 const load = u => new Promise((ok, no) => new THREE.TextureLoader().load(u, ok, undefined, no));
 (async () => {
   size(); M = makeMaterials(small ? .5 : 1);
