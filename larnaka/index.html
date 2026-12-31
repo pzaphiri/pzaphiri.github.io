@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="el"><head><meta charset="utf-8"><title>Το νέο κτίριο του ΤΕΠΑΚ στη Λάρνακα, σε 3D</title>
+<meta name="description" content="Περιηγηθείτε στο κτίριο της Σχολής του Τεχνολογικού Πανεπιστημίου Κύπρου στη Λάρνακα: εξωτερικό με τη λίμνη και το καΐκι, τρία επίπεδα και η χρήση κάθε χώρου.">
+<link rel="canonical" href="https://zaphiris.org/larnaka/">
+<meta property="og:title" content="Το νέο κτίριο του ΤΕΠΑΚ στη Λάρνακα, σε 3D">
+<meta property="og:description" content="Περιηγηθείτε στο κτίριο της Σχολής του Τεχνολογικού Πανεπιστημίου Κύπρου στη Λάρνακα: εξωτερικό με τη λίμνη και το καΐκι, τρία επίπεδα και η χρήση κάθε χώρου.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zaphiris.org/larnaka/">
+<meta property="og:site_name" content="Panayiotis Zaphiris">
+<meta property="og:locale" content="el_GR">
+<meta property="og:image" content="https://zaphiris.org/larnaka/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Το κτίριο το σούρουπο, με φωτισμένο εσωτερικό, δίπλα στη λίμνη με το καΐκι">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#bcd3e6,#141d2b);--bg:light-dark(#fbfaf5,#17232e);--ink:light-dark(#14242d,#eef2f4);--soft:light-dark(#4b5f69,#a9bcc6);--line:light-dark(#d6dcdf,#2c4050);--hit:light-dark(#8a4a1f,#e8a673);--on:light-dark(#fff,#17241f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.5 Commissioner,"Segoe UI",sans-serif;overflow:hidden;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr) 340px}
+main{position:relative;overflow:hidden}canvas{display:block;width:100%;height:100%;touch-action:none;outline-offset:-3px}
+header{position:absolute;inset:0 0 auto;padding:16px 20px 30px;pointer-events:none}h1{margin:0;font-size:clamp(22px,2.8vw,34px);line-height:1.08;font-weight:700;letter-spacing:-.01em;max-width:17em;color:#fff;text-shadow:0 1px 14px rgb(10 30 50/.55),0 0 2px rgb(10 30 50/.5)}
+header p{margin:6px 0 0;color:#fff;max-width:46ch;text-shadow:0 1px 10px rgb(10 30 50/.7),0 0 2px rgb(10 30 50/.6)}
+nav{position:absolute;left:20px;bottom:18px;display:flex;gap:6px;flex-wrap:wrap;right:20px}
+button{font:500 15px/1.2 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:0;border-radius:8px;min-height:44px;padding:8px 14px;cursor:pointer}
+nav button{box-shadow:0 1px 8px rgb(10 30 50/.25)}
+button:focus-visible,canvas:focus-visible{outline:3px solid var(--hit)}nav button[aria-pressed=true]{background:var(--hit);color:var(--on)}#dusk{margin-inline-start:auto}
+#lab{position:absolute;inset:0;pointer-events:none;overflow:hidden}#lab span{position:absolute;left:0;top:0;font-size:13px;line-height:1.15;font-weight:500;background:var(--bg);padding:3px 7px;border-radius:5px;max-width:150px;width:max-content;text-wrap:balance;text-align:center;will-change:transform;box-shadow:0 1px 6px rgb(10 30 50/.2)}#lab .on{background:var(--hit);color:var(--on)}
+aside{background:var(--bg);display:flex;flex-direction:column;min-height:0}h2{font-size:21px;line-height:1.15;margin:0}aside p{margin:0 0 12px;color:var(--soft);font-size:15px}
+#bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px 8px}#scroll{flex:1;min-height:0;overflow:auto;padding:0 20px 28px}#scroll:focus-visible{outline:3px solid var(--hit);outline-offset:-3px}
+#fold{flex:none;display:flex;align-items:center;gap:6px;font-size:14px;padding:8px 10px 8px 14px;border:1px solid var(--line)}#fold svg{width:18px;height:18px;flex:none}#fold .k{display:none}
+.full{grid-template:minmax(0,1fr)/minmax(0,1fr)}.full #scroll,.full h2,.full header p{display:none}.full aside{position:absolute;top:0;right:0;background:none}.full #bar{padding:16px 20px 0 0}
+.full #fold{border-color:transparent;box-shadow:0 1px 8px rgb(10 30 50/.25)}.full #fold .k{display:inline}.full #fold svg{transform:scaleX(-1)}
+h3{font-size:15px;margin:18px 0 4px;display:flex;gap:8px;align-items:center}h3 i{width:14px;height:14px;border-radius:4px;flex:none}
+ul{list-style:none;margin:0;padding:0}li button{width:100%;display:flex;justify-content:space-between;gap:12px;align-items:center;text-align:start;font-weight:400;padding:6px 0;border-radius:0;border-bottom:1px solid var(--line);background:none}li button b{font-weight:500;white-space:nowrap;color:var(--soft)}li button[aria-pressed=true]{color:var(--hit);font-weight:700}
+#info{background:var(--hit);color:var(--on);padding:14px 16px;border-radius:8px;margin:0 0 14px}#info p{color:inherit;margin:4px 0 0}#info strong{font-size:18px;line-height:1.2;display:block}#info[hidden],#scroll .x{display:none}
+main #info{position:absolute;left:20px;bottom:76px;margin:0;width:max-content;max-width:min(360px,calc(100% - 40px));padding-right:56px;box-shadow:0 2px 14px rgb(10 30 50/.35)}.x{position:absolute;top:4px;right:4px;width:44px;padding:0;background:none;color:inherit;display:grid;place-items:center}.x svg{width:18px;height:18px}main .x:focus-visible{outline-color:currentColor;outline-offset:-4px}
+#wait{position:absolute;inset:auto 0 50%;text-align:center;color:var(--soft);margin:0}
+@media(max-width:760px),(orientation:portrait){body{grid-template:58% minmax(0,1fr)/minmax(0,1fr)}.full{grid-template:minmax(0,1fr) auto/minmax(0,1fr)}#fold svg{transform:rotate(90deg)}.full #fold svg{transform:rotate(-90deg)}
+.full aside{position:static;background:var(--bg)}.full h2{display:block}.full #bar{padding:6px 20px}.full #fold{border-color:var(--line);box-shadow:none}}
+@media(max-width:760px){header{padding:12px 16px 24px}header p{display:none}nav{left:0;right:0;bottom:10px;padding:0 12px;flex-wrap:nowrap;gap:4px}nav button{flex:auto;font-size:13px;padding:6px 4px}#dusk{margin:0}#bar{padding:8px 16px 6px}.full #bar{padding:6px 16px}#scroll{padding:0 16px 28px}main #info{left:12px;bottom:64px;max-width:calc(100% - 24px)}#lab span{max-width:112px;font-size:12px}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head><body>
+<main><canvas id="c" tabindex="0" aria-label="Τρισδιάστατο μοντέλο του κτιρίου. Σύρετε για περιστροφή."></canvas><div id="lab" aria-hidden="true"></div>
+<header><h1>Το κτίριο της Σχολής στη Λάρνακα</h1><p>Σύρετε για περιστροφή, πλησιάστε με δύο δάχτυλα ή τον τροχό, πατήστε έναν χώρο για τη χρήση του.</p></header>
+<p id="wait" role="status">Φορτώνει το μοντέλο…</p>
+<nav aria-label="Προβολή"><button data-v="ext">Εξωτερικό</button><button data-v="g">Ισόγειο</button><button data-v="m">Μεσοπάτωμα</button><button data-v="f">Όροφος</button><button id="dusk" aria-pressed="false">Δειλινό</button></nav></main>
+<aside aria-label="Στοιχεία"><div id="bar"><h2 id="ttl"></h2><button id="fold" aria-controls="scroll" aria-expanded="true"><span><span id="fw">Απόκρυψη</span><span class="k"> κειμένου</span></span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l5 5-5 5"/></svg></button></div>
+<div id="scroll" tabindex="0" role="group" aria-label="Κείμενο"><div id="info" hidden aria-live="polite"></div><p id="txt"></p><div id="list"></div></div></aside>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { Water } from 'three/addons/objects/Water.js';
+import { build, makeMaterials, ROOMS, USES, inPoly, w2m, solid, GLOW } from './model.js';
+import { buildSite, groundMaterial, farMaterial, waterShape, WATER_Y, LAMPS } from './site.js';
+import { TX } from './core.js';
+const $ = i => document.getElementById(i), cv = $('c'), box = cv.parentElement, scr = $('scroll'), small = matchMedia('(max-width:760px)').matches || navigator.maxTouchPoints > 1, Wp = (u, v, y) => { const p = w2m(u, v); return [p[0], y, p[1]]; };
+const VIEWS = {
+  ext: { t: 'Εξωτερική όψη', d: 'Το κτίριο εργαστηρίων με τα φωτοβολταϊκά, το κεντρικό κτίριο με το Student’s Hub και η πτέρυγα διδασκαλίας που πατά σε κολόνες δίπλα στη λίμνη.', cam: [-9, 8.35, 45.5], at: [28, 6, 20], fov: 50 },
+  g: { t: 'Ισόγειο', d: 'Εργαστήρια θαλασσινού νερού, αίθουσα διαλέξεων, υγρό εργαστήριο, Student’s Hub, δύο αίθουσες διδασκαλίας, αμφιθέατρο και καφετέρια. Τομή 2,6 μ. πάνω από το δάπεδο.', fit: [-14, 57, -1, 0] },
+  m: { t: 'Μεσοπάτωμα', d: 'Τέσσερα εργαστήρια πάνω από τα εργαστήρια 3 έως 5 και μηχανολογικοί χώροι του κεντρικού κτιρίου. Το υπόλοιπο κτίριο φαίνεται στη στάθμη του ισογείου.', fit: [-14, 54, 3.25, 3.2, [-37, -5, 30, 24]] },
+  f: { t: 'Όροφος', d: 'Εργαστήρια βιολογίας, χημείας και γενετικής, αίθουσες, δωμάτια μελέτης, γραφεία και η μεγάλη βεράντα, 6 μέτρα πάνω από το ισόγειο.', fit: [-14, 57, 6.05, 6] },
+};
+const FACTS = [['Επίπεδα', 'ισόγειο, μεσοπάτωμα, όροφος'], ['Υψηλότερο σημείο', '+16,65 μ.'], ['Υαλοπέτασμα εισόδου', '9,3 μ. ύψος'], ['Μήκος πτέρυγας', 'περίπου 78 μ.'], ['Μεγάλη βεράντα', '28,8 μ. μήκος'], ['Φωτοβολταϊκά', '176 πλαίσια']];
+const TAGS = [['Κτίριο εργαστηρίων', [-22.7, 12.2, 9.5]], ['Κύρια είσοδος', Wp(-4, -1.2, 4), [.82, -.57]], ['Student’s Hub', [24, 12.3, 8]], ['Πτέρυγα διδασκαλίας και εργαστηρίων', Wp(50, 5.75, 12.6)], ['Κλιμακοστάσιο 2', Wp(31.3, -3.5, 16)], ['Καφετέρια', Wp(57, 6.6, 2.2), [-.82, .57]], ['Λίμνη με καΐκι', [12.6, 5.2, 41.2]], ['Μεγάλη βεράντα', Wp(31, 15, 8), [-.82, .57]], ['Αμφιθέατρο', Wp(35.5, 12, 2.2), [-.82, .57]], ['Κεντρικό κτίριο', [9.5, 10.25, 21.35], [0, 1]], ['Student’s Hub', [22.6, 2.9, 18.05], [0, 1]]];
+const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(36, 1, 1, 4000), R = new THREE.WebGLRenderer({ canvas: cv, antialias: true, powerPreference: 'high-performance' });
+R.setPixelRatio(Math.min(devicePixelRatio, 2)); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.toneMapping = THREE.ACESFilmicToneMapping;
+// ---- ουρανός (θόλος με διαβάθμιση, ήλιο και αραιά σύννεφα) ----
+const skyU = { top: { value: new THREE.Color() }, mid: { value: new THREE.Color() }, hor2: { value: new THREE.Color() }, band: { value: .2 }, hor: { value: new THREE.Color() }, gnd: { value: new THREE.Color() }, sunDir: { value: new THREE.Vector3() }, sunCol: { value: new THREE.Color() }, glow: { value: 1 }, cloud: { value: new THREE.Color() }, cover: { value: .5 } };
+const skyMat = new THREE.ShaderMaterial({ uniforms: skyU, side: THREE.BackSide, depthWrite: false, fog: false,
+  vertexShader: 'varying vec3 vD; void main(){ vD = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+  fragmentShader: `varying vec3 vD; uniform vec3 top, mid, hor, hor2, gnd, sunDir, sunCol, cloud; uniform float glow, cover, band;
+float h2(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+float n2(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(h2(i), h2(i + vec2(1, 0)), f.x), mix(h2(i + vec2(0, 1)), h2(i + vec2(1, 1)), f.x), f.y); }
+float fbm(vec2 p){ float a = .5, s = 0.; for (int i = 0; i < 5; i++){ s += a * n2(p); p = p * 2.03 + 7.1; a *= .5; } return s; }
+void main(){ vec3 d = normalize(vD); float h = d.y, t = clamp(h, 0., 1.), az = dot(normalize(d.xz + vec2(1e-5)), normalize(sunDir.xz)) * .5 + .5; vec3 hz = mix(hor2, hor, az * az);   // ο ορίζοντας είναι θερμότερος προς τον ήλιο
+  vec3 c = t < band ? mix(hz, mid, smoothstep(0., 1., t / band)) : mix(mid, top, pow((t - band) / (1. - band), .62)); float s = max(dot(d, sunDir), 0.);
+  c += sunCol * (pow(s, 900.) * 9. + pow(s, 40.) * glow * .45 + pow(s, 5.) * glow * .16);
+  if (h > 0.) { vec2 q = d.xz / (h + .12) * 1.1; float n = fbm(q + vec2(3.7, 1.3)); float m = smoothstep(1. - cover, 1. - cover + .32, n) * smoothstep(.02, .3, h); c = mix(c, cloud + sunCol * pow(s, 6.) * .25, m * .82); }
+  else c = mix(hz, gnd, clamp(-h * 16., 0., 1.));
+  gl_FragColor = vec4(c, 1.);
+  #include <tonemapping_fragment>
+  #include <colorspace_fragment>
+}` });
+const dome = new THREE.Mesh(new THREE.SphereGeometry(1800, 32, 20), skyMat); dome.frustumCulled = false; scene.add(dome);
+const pm = new THREE.PMREMGenerator(R), envScene = new THREE.Scene(), envDome = new THREE.Mesh(dome.geometry, skyMat); envScene.add(envDome); let envRT = null;
+const hemi = new THREE.HemisphereLight(), sun = new THREE.DirectionalLight(), zen = new THREE.DirectionalLight();
+const SM = small ? 2048 : 4096; sun.castShadow = true; sun.shadow.mapSize.set(SM, SM); sun.shadow.bias = -.00035; sun.shadow.normalBias = .045; Object.assign(sun.shadow.camera, { left: -105, right: 105, top: 82, bottom: -82, near: 20, far: 520 });
+zen.castShadow = true; zen.shadow.mapSize.set(small ? 1024 : 2048, small ? 1024 : 2048); zen.shadow.bias = -.0006; zen.shadow.normalBias = .08; Object.assign(zen.shadow.camera, { left: -100, right: 100, top: 75, bottom: -75, near: 20, far: 420 });
+const AT = new THREE.Vector3(15, 0, 28); sun.target.position.copy(AT); zen.target.position.copy(AT); zen.position.set(AT.x + 6, 300, AT.z + 9); scene.add(hemi, sun, sun.target, zen, zen.target);
+const N = [.972, -.233], E = [.233, .972];   // βορράς και ανατολή του σχεδίου στους άξονες x, z
+const sunVec = (az, el) => { const a = az * Math.PI / 180, e = el * Math.PI / 180; return new THREE.Vector3((N[0] * Math.cos(a) + E[0] * Math.sin(a)) * Math.cos(e), Math.sin(e), (N[1] * Math.cos(a) + E[1] * Math.sin(a)) * Math.cos(e)); };
+const LOOK = {
+  day: { az: 204, el: 46, top: '#2f6fb6', mid: '#7ba6d2', band: .2, hor: '#c9d9e5', hor2: '#bfd3e4', inn: 0, gnd: '#c4d6e4', sunCol: '#fff1d6', glow: 1, cloud: '#ffffff', cover: .46, sun: 3.3, sunC: '#fff0d8', zen: .95, zenC: '#cfe2ff', hemi: .42, hs: '#d7e7ff', hg: '#b8a888', env: .62, exp: 1.02, fog: '#c4d6e4', lamp: 0, glass: .4 },
+  dusk: { az: 268, el: 6, top: '#22396a', mid: '#8a93bd', band: .17, hor: '#ffb06a', hor2: '#c9a3a6', inn: 1, gnd: '#b9958c', sunCol: '#ffb070', glow: 2.4, cloud: '#f0b09a', cover: .5, sun: 1.7, sunC: '#ff9a58', zen: .5, zenC: '#8094c8', hemi: .34, hs: '#93a6d6', hg: '#6f5f52', env: .55, exp: 1.2, fog: '#c8a39a', lamp: 2.6, glass: .2 },
+};
+let fov0 = 36, M, part = {}, water, halo, pool, look = 'day', view = 'ext', sel = null, hl = null, dirty = 3, go = null, tags = [], ready = false;
+function setLook(k) {
+  look = k; const L = LOOK[k], d = sunVec(L.az, L.el);
+  skyU.top.value.set(L.top); skyU.mid.value.set(L.mid); skyU.hor2.value.set(L.hor2); skyU.band.value = L.band; skyU.hor.value.set(L.hor); skyU.gnd.value.set(L.gnd); skyU.sunDir.value.copy(d); skyU.sunCol.value.set(L.sunCol); skyU.glow.value = L.glow; skyU.cloud.value.set(L.cloud); skyU.cover.value = L.cover;
+  sun.position.copy(AT).addScaledVector(d, 260); sun.color.set(L.sunC); sun.intensity = L.sun; zen.color.set(L.zenC); zen.intensity = L.zen; hemi.color.set(L.hs); hemi.groundColor.set(L.hg); hemi.intensity = L.hemi;
+  R.toneMappingExposure = L.exp; scene.fog = new THREE.Fog(L.fog, 260, 1500);
+  const tm = R.toneMapping; R.toneMapping = THREE.NoToneMapping; envRT?.dispose(); envRT = pm.fromScene(envScene, 0, 1, 4000); R.toneMapping = tm; scene.environment = envRT.texture; scene.environmentIntensity = L.env;
+  if (M) { M.ceil.emissiveIntensity = L.lamp; M.lampG.emissiveIntensity = L.lamp * 2.5; M.glass.opacity = L.glass; M.logo.emissiveIntensity = L.inn * .5; for (const [m, e] of GLOW) m.emissiveIntensity = e * L.inn; }
+  if (halo) halo.visible = pool.visible = L.inn > 0;
+  if (water) { water.material.uniforms.sunDirection.value.copy(d); water.material.uniforms.sunColor.value.set(L.sunC).multiplyScalar(k === 'day' ? 1 : .8); water.material.uniforms.waterColor.value.set(k === 'day' ? '#1d5560' : '#16343f'); }
+  $('dusk').setAttribute('aria-pressed', k === 'dusk'); document.body.style.setProperty('--sky', L.hor2); dirty = 4;
+}
+const ctl = new OrbitControls(cam, cv); ctl.maxPolarAngle = 1.52; ctl.minDistance = 6; ctl.maxDistance = 420; ctl.enableDamping = true; ctl.dampingFactor = .12; ctl.zoomToCursor = true;
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c])), num = a => Math.round(a).toLocaleString('el'), lvl = q => ({ g: 'Ισόγειο', m: 'Μεσοπάτωμα', f: 'Όροφος' }[q.level]);
+function pick(q, move) {
+  sel = q; if (hl) { scene.remove(hl); hl.geometry.dispose(); hl = null; }
+  if (q) { const s = new THREE.Shape(); q.poly.forEach((p, i) => i ? s.lineTo(p[0], -p[1]) : s.moveTo(p[0], -p[1])); hl = new THREE.Mesh(new THREE.ShapeGeometry(s).rotateX(-Math.PI / 2), M.hl); hl.position.y = q.y + .05; hl.renderOrder = 5; scene.add(hl); }
+  $('info').hidden = !q; if (q) { $('info').innerHTML = `<strong>${esc(q.name)}</strong><p>${lvl(q)}, ${USES[q.use][0].toLowerCase()}, περίπου ${num(q.area)} τ.μ.</p>${q.about ? `<p>${esc(q.about)}</p>` : ''}<button class="x" aria-label="Κλείσιμο"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14"/></svg></button>`; if (move) scr.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' }); }
+  document.querySelectorAll('#list [data-r]').forEach(b => b.setAttribute('aria-pressed', !!q && b.dataset.r === q.id)); label();
+}
+function label() {
+  const L = $('lab'); L.textContent = ''; const add = (t, p, w, on) => { const e = document.createElement('span'); e.textContent = t; if (on) e.className = 'on'; L.append(e); return { e, p: new THREE.Vector3(...p), w, on }; };
+  tags = view === 'ext' ? TAGS.map(([t, p, n], i) => Object.assign(add(t, p, 100 - i), { n })) : ROOMS[view].map(q => add(q.name, [q.c[0], q.y + 1.5, q.c[1]], (q === sel ? 1e5 : 0) + (q.use === 'service' ? 0 : 400) + q.area, q === sel));
+  tags.sort((a, b) => b.w - a.w); tags.forEach(t => { t.W = t.e.offsetWidth; t.H = t.e.offsetHeight; }); dirty = 3;
+}
+function side() {
+  const V = VIEWS[view]; $('ttl').textContent = V.t; $('txt').textContent = V.d; let h = '';
+  if (view === 'ext') h = '<ul>' + FACTS.map(([a, b]) => `<li><button disabled style="cursor:default;color:var(--ink)">${a}<b>${b}</b></button></li>`).join('') + '</ul><h3>Πηγές</h3><p>Γεωμετρία από τα τελικά σχέδια κατασκευής του 2026 των αρχιτεκτόνων D. Michael &amp; Associates: κατόψεις ισογείου, μεσοπατώματος, ορόφου και δώματος, όψεις Α έως G, τομές και σχέδιο περιβάλλοντος χώρου. Τοίχοι, κολόνες και θύρες διαβάστηκαν απευθείας από τις κατόψεις.</p><h3>Τι είναι κατά προσέγγιση</h3><p>Έπιπλα, φύτευση, καΐκι και εξοπλισμός δώματος είναι ενδεικτικά. Ύψη μικρών παραθύρων και εσωτερικά υλικά ακολουθούν τις όψεις και τον πίνακα τελειωμάτων όπου διαβάζονται, αλλιώς εκτίμηση. Τα εμβαδά είναι καθαρά και στρογγυλεμένα. Το τοπίο γύρω από το οικόπεδο είναι σκηνικό και δεν αποδίδει τη γειτονιά.</p>';
+  else for (const u in USES) { const a = ROOMS[view].filter(q => q.use === u); if (a.length) h += `<h3><i style="background:${USES[u][1]}"></i>${USES[u][0]}</h3><ul>` + a.map(q => `<li><button data-r="${q.id}" aria-pressed="false">${esc(q.name)}<b>${num(q.area)} τ.μ.</b></button></li>`).join('') + '</ul>'; }
+  $('list').innerHTML = h; scr.scrollTop = 0;
+}
+function show(v, jump) {
+  view = v; const V = VIEWS[v]; if (!part[v]) { part[v] = build(M, v); scene.add(part[v]); }
+  for (const k in VIEWS) if (part[k]) part[k].visible = k === v;
+  document.querySelectorAll('nav [data-v]').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v)); pick(null); side(); label();
+  const f1 = V.fov || 36; if (jump || calm) { fov0 = f1; setFov(); } const fr = frame(v, f1), [to, at] = fr;
+  start = fr; go = { t: jump || calm ? 1 : 0, t0: performance.now(), a: cam.position.clone(), b: to, c: ctl.target.clone(), d: at, fa: fov0, fb: f1 }; shadows(); dirty = 4;
+}
+const smp = {}; let start = null;
+const atHome = () => ready && start && (go ? go.b === start[0] : cam.position.distanceTo(start[0]) < .6 && ctl.target.distanceTo(start[1]) < .6);   // ο θεατής δεν έχει μετακινήσει την αρχική λήψη
+function frame(v, f1) {   // θέση κάμερας: χειροκίνητη για το εξωτερικό, υπολογισμένη ώστε να χωρά όλος ο όροφος για τις κατόψεις
+  const V = VIEWS[v]; if (!V.fit) return [new THREE.Vector3(...V.cam), new THREE.Vector3(...V.at)];
+  const [az, el, y0, yt, rc] = V.fit, e = el * Math.PI / 180;
+  if (!smp[v]) { const P = smp[v] = []; part[v].traverse(o => { const q = o.geometry?.attributes.position; if (q) for (let i = 0; i < q.count; i += 19) if (q.getY(i) >= y0 && (!rc || (q.getX(i) > rc[0] && q.getZ(i) > rc[1] && q.getX(i) < rc[2] && q.getZ(i) < rc[3]))) P.push(new THREE.Vector3(q.getX(i), q.getY(i), q.getZ(i))); }); }
+  const b = box.getBoundingClientRect(), hp = document.querySelector('header p').getBoundingClientRect(), h1 = document.querySelector('h1').getBoundingClientRect(), nv = document.querySelector('nav').getBoundingClientRect();
+  const tv = tanV(f1), th = tv * cam.aspect, mt = ((hp.height ? hp.bottom : h1.bottom) - b.top + 6) / b.height * 2, mb = (b.bottom - nv.top + 10) / b.height * 2, kx = (1 - 28 / b.width) * th, kt = (1 - mt) * tv, kb = (1 - mb) * tv;
+  const fit = deg => { const a = deg * Math.PI / 180, zc = new THREE.Vector3(Math.sin(a) * Math.cos(e), Math.sin(e), Math.cos(a) * Math.cos(e)), xc = new THREE.Vector3(0, 1, 0).cross(zc).normalize(), yc = zc.clone().cross(xc);
+    let Rr = -1e9, L = 1e9, T = -1e9, Bm = 1e9; for (const p of smp[v]) { const x = p.dot(xc), y = p.dot(yc), c = p.dot(zc); Rr = Math.max(Rr, x + kx * c); L = Math.min(L, x - kx * c); T = Math.max(T, y + kt * c); Bm = Math.min(Bm, y - kb * c); }
+    const d = Math.max((Rr - L) / (2 * kx), (T - Bm) / (kt + kb)), E = xc.clone().multiplyScalar((Rr + L) / 2).addScaledVector(yc, (T - kt * d + Bm + kb * d) / 2).addScaledVector(zc, d), at = E.clone().addScaledVector(zc, -(E.y - yt) / zc.y);
+    return { deg, at, E, s: E.distanceTo(at) }; };
+  // σε ψηλό και στενό καμβά η κάτοψη στρέφεται ώστε να γεμίζει το ύψος
+  let k = fit(az); if (cam.aspect < .95) { const q = [...Array(23)].map((_, i) => fit(az + (i + 1) * 15)).reduce((m, n) => n.s < m.s ? n : m); if (q.s < k.s * .9) k = q; }
+  return [k.E, k.at, k.deg];
+}
+function shadows() { sun.shadow.needsUpdate = zen.shadow.needsUpdate = true; }
+const v3 = new THREE.Vector3();
+function hidden(p) { const c = cam.position, dx = c.x - p.x, dy = c.y - p.y, dz = c.z - p.z, l = Math.hypot(dx, dy, dz); for (let s = 2.5; s < l && p.y + dy / l * s < 15; s += 1.5) if (solid(p.x + dx / l * s, p.y + dy / l * s, p.z + dz / l * s)) return true; return false; }
+function place() {
+  const w = box.clientWidth, h = box.clientHeight, used = [], seen = new Set(), hd = document.querySelector('header').getBoundingClientRect(), nv = document.querySelector('nav').getBoundingClientRect(); used.push([0, 0, Math.min(w, 560), hd.bottom - 20], [0, nv.top - 6, w, h]);
+  for (const e of [$('fold'), $('info')]) { const r = e.getBoundingClientRect(); if (r.width && r.left < w && r.top < h) used.push([r.left - 4, r.top - 4, r.right + 4, r.bottom + 4]); }
+  for (const t of tags) { v3.copy(t.p).project(cam); const x = (v3.x + 1) / 2 * w - t.W / 2, y = (1 - v3.y) / 2 * h - t.H / 2, r = [x - 3, y - 3, x + t.W + 3, y + t.H + 3], ok = v3.z < 1 && (!t.n || (cam.position.x - t.p.x) * t.n[0] + (cam.position.z - t.p.z) * t.n[1] > 0) && seen.size < (w < 500 ? 7 : 99) && !seen.has(t.e.textContent) && (view !== 'ext' || !hidden(t.p)) && x > 2 && y > 2 && r[2] < w && r[3] < h && !used.some(u => r[0] < u[2] && r[2] > u[0] && r[1] < u[3] && r[3] > u[1]);
+    t.e.style.visibility = ok ? '' : 'hidden'; if (ok) { t.e.style.transform = `translate(${x}px,${y}px)`; used.push(r); seen.add(t.e.textContent); } }
+}
+function loop() {
+  requestAnimationFrame(loop); if (!ready) return;
+  if (go) { go.t = go.t === 1 ? 1 : Math.min(1, (performance.now() - go.t0) / 950); const k = go.t < .5 ? 4 * go.t ** 3 : 1 - (2 - 2 * go.t) ** 3 / 2; cam.position.lerpVectors(go.a, go.b, k); ctl.target.lerpVectors(go.c, go.d, k); if (go.fa !== go.fb) { fov0 = go.fa + (go.fb - go.fa) * k; setFov(); } if (go.t === 1) go = null; dirty = 3; }
+  if (ctl.update()) dirty = 3; if (dirty > 0) { dirty--; draw(); }
+}
+function draw() { dome.position.copy(cam.position); R.render(scene, cam); place(); }
+// κατακόρυφο πεδίο: σε στενό καμβά μένει σταθερό το οριζόντιο, σε φαρδύ στενεύει λίγο ώστε το κτίριο να φαίνεται μεγαλύτερο
+const tanV = f => Math.min(.6494, Math.tan(f * Math.PI / 360) * (cam.aspect < 1.18 ? 1.18 / cam.aspect : Math.sqrt(1.18 / cam.aspect)));
+const setFov = () => { cam.fov = 2 * Math.atan(tanV(fov0)) * 57.2958; cam.updateProjectionMatrix(); };
+let W0 = 0, H0 = 0;
+const size = () => { const w = box.clientWidth, h = box.clientHeight; if (!w || !h || (w === W0 && h === H0)) return; const home = atHome(); W0 = w; H0 = h; R.setSize(w, h, false); cam.aspect = w / h; setFov();
+  if (home && VIEWS[view].fit) { const f1 = VIEWS[view].fov || 36, old = start[2], fr = start = frame(view, f1); fov0 = f1; setFov();
+    if (fr[2] !== old && !calm) go = { t: 0, t0: performance.now(), a: cam.position.clone(), b: fr[0], c: ctl.target.clone(), d: fr[1], fa: f1, fb: f1 }; else { go = null; cam.position.copy(fr[0]); ctl.target.copy(fr[1]); ctl.update(); } }
+  dirty = 3; if (ready) draw(); };
+new ResizeObserver(size).observe(box);
+// απόκρυψη και εμφάνιση του κειμένου· όσο είναι κρυφό, τα στοιχεία του χώρου εμφανίζονται σε κάρτα πάνω στο μοντέλο
+$('fold').onclick = () => { const f = document.body.classList.toggle('full'), b = $('fold'); $('fw').textContent = f ? 'Εμφάνιση' : 'Απόκρυψη'; b.setAttribute('aria-expanded', !f); if (f) box.append($('info')); else scr.prepend($('info')); size(); dirty = 3; };
+$('info').onclick = e => { if (e.target.closest('.x')) { pick(null); cv.focus({ preventScroll: true }); } };
+document.querySelector('nav').onclick = e => { const b = e.target.closest('button'); if (!b || !ready) return; if (b.id === 'dusk') setLook(look === 'day' ? 'dusk' : 'day'); else show(b.dataset.v); b.scrollIntoView({ block: 'nearest', inline: 'nearest' }); };
+const fly = q => { const d = new THREE.Vector3(q.c[0], q.y, q.c[1]); go = { t: calm ? 1 : 0, t0: performance.now(), a: cam.position.clone(), b: cam.position.clone().sub(ctl.target).setLength(Math.min(46, cam.position.distanceTo(ctl.target))).add(d), c: ctl.target.clone(), d, fa: fov0, fb: fov0 }; };
+$('list').onclick = e => { const b = e.target.closest('[data-r]'); if (b) { const q = ROOMS[view].find(q => q.id === b.dataset.r); pick(q === sel ? null : q, true); if (sel) fly(q); } };
+let dn; cv.addEventListener('pointerdown', e => { dn = [e.clientX, e.clientY]; go = null; });
+cv.addEventListener('pointerup', e => { if (!dn || Math.hypot(e.clientX - dn[0], e.clientY - dn[1]) > 6 || view === 'ext') return; const b = cv.getBoundingClientRect(), ray = new THREE.Raycaster(); ray.setFromCamera(new THREE.Vector2((e.clientX - b.left) / b.width * 2 - 1, 1 - (e.clientY - b.top) / b.height * 2), cam);
+  let best = null, bt = 1e9; const o = ray.ray.origin, d = ray.ray.direction; for (const q of ROOMS[view]) { const t = (q.y - o.y) / d.y; if (t > 0 && t < bt && inPoly(o.x + d.x * t, o.z + d.z * t, q.poly)) { best = q; bt = t; } }
+  if (best || sel) pick(best === sel ? null : best, true); });
+cv.addEventListener('keydown', e => { const s = { ArrowLeft: [-.12, 0], ArrowRight: [.12, 0], ArrowUp: [0, -.08], ArrowDown: [0, .08] }[e.key]; if (!s) return; e.preventDefault(); const p = new THREE.Spherical().setFromVector3(cam.position.clone().sub(ctl.target)); p.theta += s[0]; p.phi = Math.min(1.5, Math.max(.05, p.phi + s[1])); cam.position.setFromSpherical(p).add(ctl.target); dirty = 3; });
+const isDark = () => { const s = getComputedStyle(document.documentElement).colorScheme; return s === 'dark' || (s !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches); };
+new MutationObserver(() => ready && setLook(isDark() ? 'dusk' : 'day')).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] }); matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => ready && setLook(isDark() ? 'dusk' : 'day'));
+const load = u => new Promise((ok, no) => new THREE.TextureLoader().load(u, ok, undefined, no));
+(async () => {
+  size(); M = makeMaterials(small ? .5 : 1);
+  const [site, logo] = await Promise.all([load(small ? 'site_s.png' : 'site.png'), load('logo.png')]);
+  logo.colorSpace = THREE.SRGBColorSpace; logo.anisotropy = 8; M.logo.map = M.logo.emissiveMap = logo; M.logo.emissive.set(0xffffff); M.logo.emissiveIntensity = 0; M.ground = groundMaterial(site); M.far = farMaterial();
+  part.site = buildSite(M); scene.add(part.site);
+  water = new Water(new THREE.ShapeGeometry(waterShape()), { textureWidth: small ? 512 : 1024, textureHeight: small ? 512 : 1024, waterNormals: TX.waterN, sunDirection: new THREE.Vector3(), sunColor: 0xffffff, waterColor: 0x1d5560, distortionScale: 1.1, fog: true });
+  water.material.fragmentShader = water.material.fragmentShader.replace('vec3( 0.1 ) + reflectionSample * 0.9 + reflectionSample * specularLight', 'vec3( 0.02, 0.05, 0.06 ) + reflectionSample * vec3( 0.66, 0.8, 0.84 ) + reflectionSample * specularLight');
+  water.rotation.x = -Math.PI / 2; water.position.y = WATER_Y; water.material.uniforms.size.value = 26; water.material.uniforms.time.value = 3.1; scene.add(water);
+  // λάμψη και φωτεινή κηλίδα κάτω από κάθε φωτιστικό, μόνο στο δειλινό
+  { const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d'), g = x.createRadialGradient(64, 64, 0, 64, 64, 64); g.addColorStop(0, 'rgba(255,238,200,1)'); g.addColorStop(.16, 'rgba(255,214,150,.6)'); g.addColorStop(.5, 'rgba(255,190,110,.14)'); g.addColorStop(1, 'rgba(255,180,100,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128);
+    const gt = new THREE.CanvasTexture(c); gt.colorSpace = THREE.SRGBColorSpace; const pos = [], uv = [], idx = [], r = 5.2;
+    LAMPS.forEach(([x, z], i) => { pos.push(x - r, -.1, z - r, x - r, -.1, z + r, x + r, -.1, z + r, x + r, -.1, z - r); uv.push(0, 0, 0, 1, 1, 1, 1, 0); idx.push(i * 4, i * 4 + 1, i * 4 + 2, i * 4, i * 4 + 2, i * 4 + 3); });
+    const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); pg.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); pg.setIndex(idx);
+    pool = new THREE.Mesh(pg, new THREE.MeshBasicMaterial({ map: gt, transparent: true, opacity: .5, blending: THREE.AdditiveBlending, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -3, polygonOffsetUnits: -3 })); pool.renderOrder = 2;
+    halo = new THREE.Points(new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute(LAMPS.flatMap(p => [p[0], 4.15, p[1]]), 3)), new THREE.PointsMaterial({ map: gt, size: 3.4, sizeAttenuation: true, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false })); scene.add(pool, halo); }
+  sun.shadow.autoUpdate = zen.shadow.autoUpdate = false;
+  setLook(isDark() ? 'dusk' : 'day'); ready = true; show('ext', true); $('wait').remove(); document.fonts?.ready.then(label);
+  self.__m = { THREE, scene, part, cam, ctl, show, pick, ROOMS, setLook, M, R };
+})().catch(e => { $('wait').textContent = 'Το μοντέλο δεν φορτώθηκε. Ανανεώστε τη σελίδα.'; console.error(e); });
+loop();
+</script></body></html>

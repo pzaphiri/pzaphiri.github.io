@@ -4,6 +4,7 @@ Personal website of Prof. Panayiotis Zaphiris. Plain HTML and CSS, with no build
 
 - `index.html`: home page
 - `about/`, `research/` (includes projects), `publications/`, `teaching/`, `leadership/`, `news/` (includes talks), `contact/`: one `index.html` each
+- `larnaka/`: 3D model of the new building in Larnaca, a page of its own in Greek; `share.jpg` is its picture on social media
 - `assets/style.css`: design
 - `assets/publications.js`: the search box on the publications page
 - `assets/reading.js`: the "Reading options" menu
