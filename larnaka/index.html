@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="el"><head><meta charset="utf-8"><title>Το κτίριο της Σχολής Θαλάσσιων Επιστημών, Τεχνολογίας και Βιώσιμης Ανάπτυξης</title>
+<html lang="el"><head><meta charset="utf-8"><title>Το κτίριο της Σχολής Θαλάσσιων Επιστημών, Τεχνολογίας και Βιώσιμης Ανάπτυξης του ΤΕΠΑΚ στην Λάρνακα</title>
 <meta name="description" content="Το νέο κτίριο του Τεχνολογικού Πανεπιστημίου Κύπρου στη Λάρνακα σε 3D: εξωτερικό με τη λίμνη και το καΐκι, τρία επίπεδα και η χρήση κάθε χώρου.">
 <link rel="canonical" href="https://zaphiris.org/larnaka/">
-<meta property="og:title" content="Το κτίριο της Σχολής Θαλάσσιων Επιστημών, Τεχνολογίας και Βιώσιμης Ανάπτυξης">
+<meta property="og:title" content="Το κτίριο της Σχολής Θαλάσσιων Επιστημών, Τεχνολογίας και Βιώσιμης Ανάπτυξης του ΤΕΠΑΚ στην Λάρνακα">
 <meta property="og:description" content="Το νέο κτίριο του Τεχνολογικού Πανεπιστημίου Κύπρου στη Λάρνακα σε 3D: εξωτερικό με τη λίμνη και το καΐκι, τρία επίπεδα και η χρήση κάθε χώρου.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://zaphiris.org/larnaka/">
@@ -23,7 +23,7 @@
 *{box-sizing:border-box;min-width:0}html,body{height:100%}
 body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.5 Commissioner,"Segoe UI",sans-serif;overflow:hidden;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr) 340px}
 main{position:relative;overflow:hidden}canvas{display:block;width:100%;height:100%;touch-action:none;outline-offset:-3px}
-header{position:absolute;inset:0 0 auto;padding:16px 20px 30px;pointer-events:none}h1{margin:0;font-size:clamp(20px,2.5vw,31px);line-height:1.12;font-weight:700;letter-spacing:-.01em;max-width:min(24em,calc(100vw - 32px));text-wrap:balance;color:#fff;text-shadow:0 1px 14px rgb(10 30 50/.55),0 0 2px rgb(10 30 50/.5)}
+header{position:absolute;inset:0 0 auto;padding:16px 20px 30px;pointer-events:none}h1{margin:0;font-size:clamp(19px,2.15vw,29px);line-height:1.12;font-weight:700;letter-spacing:-.01em;max-width:min(31em,calc(100vw - 32px));text-wrap:balance;color:#fff;text-shadow:0 1px 14px rgb(10 30 50/.55),0 0 2px rgb(10 30 50/.5)}
 header p{margin:6px 0 0;color:#fff;max-width:46ch;text-shadow:0 1px 10px rgb(10 30 50/.7),0 0 2px rgb(10 30 50/.6)}
 nav{position:absolute;left:20px;bottom:18px;display:flex;gap:6px;flex-wrap:wrap;right:20px}
 button{font:500 15px/1.2 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:0;border-radius:8px;min-height:44px;padding:8px 14px;cursor:pointer}
@@ -47,7 +47,7 @@ main #info{position:absolute;left:20px;bottom:76px;margin:0;width:max-content;ma
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 </head><body>
 <main><canvas id="c" tabindex="0" aria-label="Τρισδιάστατο μοντέλο του κτιρίου. Σύρετε για περιστροφή."></canvas><div id="lab" aria-hidden="true"></div>
-<header><h1>Το κτίριο της Σχολής Θαλάσσιων Επιστημών, Τεχνολογίας και Βιώσιμης Ανάπτυξης</h1><p>Σύρετε για περιστροφή, πλησιάστε με δύο δάχτυλα ή τον τροχό, πατήστε έναν χώρο για τη χρήση του.</p></header>
+<header><h1>Το κτίριο της Σχολής Θαλάσσιων Επιστημών, Τεχνολογίας και Βιώσιμης Ανάπτυξης του ΤΕΠΑΚ στην Λάρνακα</h1><p>Σύρετε για περιστροφή, πλησιάστε με δύο δάχτυλα ή τον τροχό, πατήστε έναν χώρο για τη χρήση του.</p></header>
 <p id="wait" role="status">Φορτώνει το μοντέλο…</p>
 <nav aria-label="Προβολή"><button data-v="ext">Εξωτερικό</button><button data-v="g">Ισόγειο</button><button data-v="m">Μεσοπάτωμα</button><button data-v="f">Όροφος</button><button id="dusk" aria-pressed="false">Δειλινό</button></nav></main>
 <aside aria-label="Στοιχεία"><div id="bar"><h2 id="ttl"></h2><button id="fold" aria-controls="scroll" aria-expanded="true"><span><span id="fw">Απόκρυψη</span><span class="k"> κειμένου</span></span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l5 5-5 5"/></svg></button></div>
