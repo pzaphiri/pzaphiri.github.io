@@ -144,6 +144,7 @@ export function makeMaterials(q = 1) {
   M.trunk = S({ color: 0x7a6248, roughness: 1 });
   M.car1 = S({ color: 0xd9dadb, metalness: .6, roughness: .3 }); M.car2 = S({ color: 0x2f3b4c, metalness: .6, roughness: .3 }); M.car3 = S({ color: 0x8c2f2a, metalness: .6, roughness: .3 });
   M.carG = S({ color: 0x1b2026, metalness: .8, roughness: .1 });
+  M.car4 = S({ color: 0xf0f0ed, metalness: .15, roughness: .28 }); M.car5 = S({ color: 0x5a626a, metalness: .6, roughness: .32 }); M.tyre = S({ color: 0x17191b, roughness: .95 }); M.paintB = S({ color: 0x2b62ae, roughness: .85 });
   M.line = S({ color: 0xf3f1ea, roughness: .9 });
   M.lampG = S({ color: 0xfff6e0, emissive: 0xffe2a8, emissiveIntensity: 0, roughness: .4 });
   M.shade = new THREE.MeshBasicMaterial({ color: 0x1a2412, transparent: true, opacity: .3, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 });
