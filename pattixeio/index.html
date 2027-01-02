@@ -67,7 +67,7 @@ main #info{position:absolute;left:20px;bottom:132px;margin:0;width:max-content;m
 @media(max-width:360px){nav button{font-size:12px;padding:6px 1px}#walk{font-size:13px;padding:8px 10px;gap:6px}#names{font-size:13px;padding:8px 10px}}
 .gal{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 8px}.gal button{aspect-ratio:16/9;border-radius:8px;background:var(--line) center/cover no-repeat;padding:0;min-height:0}#lb{position:fixed;inset:0;z-index:90;background:rgba(10,14,18,.94);display:flex;align-items:center;justify-content:center}#lb[hidden]{display:none}#lb img{max-width:100%;max-height:100%;object-fit:contain}#lb p{position:absolute;left:16px;bottom:12px;margin:0;color:#fff;font-size:15px;text-shadow:0 1px 4px #000}#lb button{position:absolute;top:12px;right:12px;font-size:15px;padding:10px 16px;border-radius:8px;background:#fff;color:#1d2730;font-weight:600}
 </style>
-<script>fetch("v.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(/^[0-9a-f]{8}$/.test(v)&&v!=="dc164420"&&sessionStorage.getItem("v")!==v){sessionStorage.setItem("v",v);location.reload()}}).catch(()=>{})</script>
+<script>fetch("v.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(/^[0-9a-f]{8}$/.test(v)&&v!=="52e294cd"&&sessionStorage.getItem("v")!==v){sessionStorage.setItem("v",v);location.reload()}}).catch(()=>{})</script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/","./core.js":"./core.js?v=45a3de39","./data.js":"./data.js?v=fc36ad65","./furn.js":"./furn.js?v=a6846113","./model.js":"./model.js?v=6a415e38","./rooms.js":"./rooms.js?v=c63fc495","./site.js":"./site.js?v=fe7c5a22","./stops.js":"./stops.js?v=3f690eeb","./tour.js":"./tour.js?v=25f064ba"}}</script>
 </head><body>
 <main><canvas id="c" tabindex="0" aria-label="Τρισδιάστατο μοντέλο του κτιρίου. Σύρετε για περιστροφή."></canvas><div id="lab" aria-hidden="true"></div>
@@ -87,7 +87,7 @@ import { buildSite, LAMPS } from './site.js';
 import { makeTour } from './tour.js';
 const $ = i => document.getElementById(i), cv = $('c'), box = cv.parentElement, scr = $('scroll'), small = matchMedia('(max-width:760px)').matches || navigator.maxTouchPoints > 1;
 const VIEWS = {
-  ext: { t: 'Εξωτερική όψη', d: 'Η δυτική πλευρά με την αυλή, τη νέα πέργκολα και τις περσίδες με όψη ξύλου. Πίσω υψώνεται η μεγάλη αίθουσα με τη νέα δίρριχτη στέγη. Η κύρια είσοδος βρίσκεται δεξιά, προς τον χώρο στάθμευσης.', cam: [-17, 15.5, 47], at: [12.2, 1.2, 16.2], fov: 36, hw: .36, hh: .27 },
+  ext: { t: 'Εξωτερική όψη', d: 'Η κύρια είσοδος από τον χώρο στάθμευσης, με τον γυάλινο προθάλαμο κάτω από τη νέα δίρριχτη στέγη της μεγάλης αίθουσας. Αριστερά η αυλή της δυτικής πλευράς με τη νέα πέργκολα και τις περσίδες με όψη ξύλου.', cam: [17.1, 2.5, 58.6], at: [12.8, 1.1, 25], fov: 36, hw: .38, hh: .27 },
   f0: { t: 'Κάτοψη ισογείου', d: 'Όλοι οι χώροι μετά την ανακαίνιση. Ο μεγάλος ενιαίος χώρος δεξιά χωρίστηκε με καμπύλο τοίχο σε χώρο εκδηλώσεων και χώρους συναντήσεων και εργασίας. Πατήστε έναν χώρο για τη χρήση του.', fit: [0, 62, -.02, 0, [-1.2, -1.2, 27.5, 31.6]] },
 };
 const NAMES = { f0: 'Ισόγειο' };
