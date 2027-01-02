@@ -8,7 +8,7 @@ Personal website of Prof. Panayiotis Zaphiris. Plain HTML and CSS, with no build
 - `kliniki/`: 3D model of the CUT Rehabilitation Clinic with its three new floors, same structure as `larnaka/`; its picture on social media is `share-2.jpg`
 - `kales-technes/`: photo slide show of the new Fine Arts laboratory building, in Greek (`index.html`, images in `img/`); its picture on social media is `share-1.jpg`
 - `foititikes-esties/`: photo slide show of the student halls at Verengaria, same structure as `kales-technes/`; its picture on social media is `share-1.jpg`
-- `eratosthenis/`, `pafos/`, `polymesa/`: photo slide shows of the Civil Engineering and ERATOSTHENES building, the School building in Paphos, and the Multimedia and Graphic Arts building, same structure as `kales-technes/`; each has its picture on social media in `share-1.jpg`
+- `eratosthenis/`, `pafos/`, `polymesa/`: photo slide shows of the Civil Engineering and ERATOSTHENES building, the School building in Paphos (with the municipal student residence), and the Multimedia and Graphic Arts building, same structure as `kales-technes/`; each has its picture on social media in `share-1.jpg`
 - `assets/style.css`: design
 - `assets/publications.js`: the search box on the publications page
 - `assets/reading.js`: the "Reading options" menu
